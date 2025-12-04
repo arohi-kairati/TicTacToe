@@ -25,8 +25,17 @@ int main() {
         printf(" %c | %c | %c \n\n", tictac[6], tictac[7], tictac[8]);
 
         // turns
-        player = (player % 2) ? 1 : 2;
-        mark = (player == 1) ? 'X' : 'O';
+        if(player%2 != 0)
+        {
+        	player = 1;
+        	mark = 'X';
+		}
+		else
+		{
+			player = 2;
+			mark = 'O';
+		}
+		
 
         printf("Player %d (%c), enter a number (1-9): ", player, mark);
         scanf("%d", &choice);
